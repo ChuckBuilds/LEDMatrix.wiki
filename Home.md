@@ -2,36 +2,62 @@
 
 Welcome to the LEDMatrix Wiki! This comprehensive documentation will help you understand, configure, and customize your LED matrix display system.
 
-## 🏠 [Home](Home) - You are here
+## 🏠 [Home](WIKI_HOME.md) - You are here
 The main wiki page with overview and navigation.
 
-## 📋 [Quick Start Guide](Quick-Start-Guide)
+## 📋 [Quick Start Guide](WIKI_QUICK_START.md)
 Get your LEDMatrix up and running in minutes with this step-by-step guide.
 
-## 🏗️ [System Architecture](System-Architecture)
+## 🏗️ [System Architecture](WIKI_ARCHITECTURE.md)
 Understand how the LEDMatrix system is organized and how all components work together.
 
-## ⚙️ [Configuration Guide](Configuration)
+## ⚙️ [Configuration Guide](WIKI_CONFIGURATION.md)
 Complete guide to configuring all aspects of your LEDMatrix system.
 
-## 🎯 [Display Managers](Display-Managers)
+## 🎯 [Display Managers](WIKI_DISPLAY_MANAGERS.md)
 Detailed documentation for each display manager and their configuration options.
 
-## 🔧 [Troubleshooting](Troubleshooting)
-Common issues, solutions, and debugging techniques.
+## 🌐 Web Interface
+- [Web Interface Installation](WEB_INTERFACE_INSTALLATION.md)
+- [Web Interface V2 Enhancements](WEB_INTERFACE_V2_ENHANCED_SUMMARY.md)
+
+## 📰 News & Feeds
+- [Sports News Manager](NEWS_MANAGER_README.md)
+- [Add Custom RSS Feeds](CUSTOM_FEEDS_GUIDE.md)
+
+## ⏱️ Dynamic Duration
+- [Feature Overview](dynamic_duration.md)
+- [Implementation Guide](DYNAMIC_DURATION_GUIDE.md)
+- [Stocks Implementation Details](DYNAMIC_DURATION_STOCKS_IMPLEMENTATION.md)
+
+## 🗄️ Caching
+- [Cache Strategy](CACHE_STRATEGY.md)
+- [Cache Management](cache_management.md)
+
+## 🧩 Troubleshooting
+- [General Troubleshooting](WIKI_TROUBLESHOOTING.md)
+- [MiLB Troubleshooting](MILB_TROUBLESHOOTING.md)
 
 ---
 
 ## Quick Navigation
 
 ### Core Features
-- [Display Managers](Display-Managers) - All display modules
-- [Configuration](Configuration) - Complete config guide
-- [System Architecture](System-Architecture) - System design
+- [Display Managers](WIKI_DISPLAY_MANAGERS.md) - All display modules
+- [Configuration](WIKI_CONFIGURATION.md) - Complete config guide
+- [Hardware Setup](WIKI_HARDWARE.md) - Physical setup
 
-### Quick Start
-- [Quick Start Guide](Quick-Start-Guide) - Get up and running
-- [Troubleshooting](Troubleshooting) - Common issues and solutions
+### Integrations
+- [Sports](WIKI_SPORTS.md) - All sports leagues
+- [Music](WIKI_MUSIC.md) - Spotify & YouTube Music
+- [Weather](WIKI_WEATHER.md) - Weather display
+- [Financial](WIKI_FINANCIAL.md) - Stocks & crypto
+- [Calendar](WIKI_CALENDAR.md) - Google Calendar
+
+### Technical
+- [Architecture](WIKI_ARCHITECTURE.md) - System design
+- [API Reference](WIKI_API_REFERENCE.md) - Technical docs
+- [Development](WIKI_DEVELOPMENT.md) - Extending the system
 
 ---
 
