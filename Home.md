@@ -1,9 +1,6 @@
-# LEDMatrix Wiki
+## LEDMatrix Wiki
 
-Welcome to the LEDMatrix Wiki! This comprehensive documentation will help you understand, configure, and customize your LED matrix display system.
-
-## 🏠 [Home](WIKI_HOME.md) - You are here
-The main wiki page with overview and navigation.
+For a richer, organized landing page with grouped links, see: [WIKI_HOME.md](../wiki/WIKI_HOME.md)
 
 ## 📋 [Quick Start Guide](WIKI_QUICK_START.md)
 Get your LEDMatrix up and running in minutes with this step-by-step guide.
