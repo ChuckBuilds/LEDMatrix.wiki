@@ -1,60 +1,53 @@
 ## LEDMatrix Wiki
 
-For a richer, organized landing page with grouped links, see: [WIKI_HOME.md](../wiki/WIKI_HOME.md)
+Welcome to the comprehensive documentation for the LEDMatrix system! This wiki will help you install, configure, and customize your LED matrix display.
 
-## 📋 [Quick Start Guide](WIKI_QUICK_START.md)
+## 🚀 Getting Started
+
+### 📋 [Quick Start Guide](WIKI_QUICK_START.md)
 Get your LEDMatrix up and running in minutes with this step-by-step guide.
 
-## 🏗️ [System Architecture](WIKI_ARCHITECTURE.md)
+### 🔧 [Installation Guide](INSTALLATION_GUIDE.md)
+Detailed installation instructions for new users and advanced configurations.
+
+## 📖 Core Documentation
+
+### 🏗️ [System Architecture](WIKI_ARCHITECTURE.md)
 Understand how the LEDMatrix system is organized and how all components work together.
 
-## ⚙️ [Configuration Guide](WIKI_CONFIGURATION.md)
+### ⚙️ [Configuration Guide](WIKI_CONFIGURATION.md)
 Complete guide to configuring all aspects of your LEDMatrix system.
 
-## 🎯 [Display Managers](WIKI_DISPLAY_MANAGERS.md)
+### 🎯 [Display Managers](WIKI_DISPLAY_MANAGERS.md)
 Detailed documentation for each display manager and their configuration options.
+
+### 🔧 [Complete Manager Guide](MANAGER_GUIDE_COMPREHENSIVE.md)
+Comprehensive documentation covering every manager, all configuration options, and detailed explanations of how everything works.
 
 ## 🌐 Web Interface
 - [Web Interface Installation](WEB_INTERFACE_INSTALLATION.md)
-- [Web Interface V2 Enhancements](WEB_INTERFACE_V2_ENHANCED_SUMMARY.md)
+- [🖥️ Complete Web UI Guide](WEB_UI_COMPLETE_GUIDE.md)
+- [Web Interface V2 Features](WEB_INTERFACE_V2_ENHANCED_SUMMARY.md)
 
-## 📰 News & Feeds
-- [Sports News Manager](NEWS_MANAGER_README.md)
-- [Add Custom RSS Feeds](CUSTOM_FEEDS_GUIDE.md)
+## 🎨 Features & Content
+- [📰 Sports News Manager](NEWS_MANAGER_README.md)
+- [📡 Custom RSS Feeds](CUSTOM_FEEDS_GUIDE.md)
+- [⏱️ Dynamic Duration Overview](dynamic_duration.md)
+- [📖 Dynamic Duration Guide](DYNAMIC_DURATION_GUIDE.md)
+- [📈 Dynamic Duration (Stocks)](DYNAMIC_DURATION_STOCKS_IMPLEMENTATION.md)
 
-## ⏱️ Dynamic Duration
-- [Feature Overview](dynamic_duration.md)
-- [Implementation Guide](DYNAMIC_DURATION_GUIDE.md)
-- [Stocks Implementation Details](DYNAMIC_DURATION_STOCKS_IMPLEMENTATION.md)
-
-## 🗄️ Caching
+## 🗄️ Performance & Caching
 - [Cache Strategy](CACHE_STRATEGY.md)
 - [Cache Management](cache_management.md)
+- [Graceful Updates](GRACEFUL_UPDATES.md)
 
 ## 🧩 Troubleshooting
 - [General Troubleshooting](WIKI_TROUBLESHOOTING.md)
 - [MiLB Troubleshooting](MILB_TROUBLESHOOTING.md)
 
----
-
-## Quick Navigation
-
-### Core Features
-- [Display Managers](WIKI_DISPLAY_MANAGERS.md) - All display modules
-- [Configuration](WIKI_CONFIGURATION.md) - Complete config guide
-- [Hardware Setup](WIKI_HARDWARE.md) - Physical setup
-
-### Integrations
-- [Sports](WIKI_SPORTS.md) - All sports leagues
-- [Music](WIKI_MUSIC.md) - Spotify & YouTube Music
-- [Weather](WIKI_WEATHER.md) - Weather display
-- [Financial](WIKI_FINANCIAL.md) - Stocks & crypto
-- [Calendar](WIKI_CALENDAR.md) - Google Calendar
-
-### Technical
-- [Architecture](WIKI_ARCHITECTURE.md) - System design
-- [API Reference](WIKI_API_REFERENCE.md) - Technical docs
-- [Development](WIKI_DEVELOPMENT.md) - Extending the system
+## 📚 Reference
+- [📋 Configuration Reference](CONFIGURATION_REFERENCE.md)
+- [Team Abbreviations & League Slugs](TEAM_ABBREVIATIONS_AND_LEAGUE_SLUGS.md)
 
 ---
 

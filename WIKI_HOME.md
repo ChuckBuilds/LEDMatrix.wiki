@@ -17,8 +17,12 @@ Complete guide to configuring all aspects of your LEDMatrix system.
 ## 🎯 [Display Managers](WIKI_DISPLAY_MANAGERS.md)
 Detailed documentation for each display manager and their configuration options.
 
+## 🔧 [Complete Manager Guide](MANAGER_GUIDE_COMPREHENSIVE.md)
+Comprehensive documentation covering every manager, all configuration options, and detailed explanations of how everything works.
+
 ## 🌐 Web Interface
 - [Web Interface Installation](WEB_INTERFACE_INSTALLATION.md)
+- [🖥️ Complete Web UI Guide](WEB_UI_COMPLETE_GUIDE.md)
 - [Web Interface V2 Enhancements](WEB_INTERFACE_V2_ENHANCED_SUMMARY.md)
 
 ## 📰 News & Feeds
@@ -38,6 +42,10 @@ Detailed documentation for each display manager and their configuration options.
 - [General Troubleshooting](WIKI_TROUBLESHOOTING.md)
 - [MiLB Troubleshooting](MILB_TROUBLESHOOTING.md)
 
+## 🚀 Install & Quick Start
+- [Installation Guide](INSTALLATION_GUIDE.md)
+- [Quick Start](WIKI_QUICK_START.md)
+
 ---
 
 ## Quick Navigation
@@ -45,19 +53,12 @@ Detailed documentation for each display manager and their configuration options.
 ### Core Features
 - [Display Managers](WIKI_DISPLAY_MANAGERS.md) - All display modules
 - [Configuration](WIKI_CONFIGURATION.md) - Complete config guide
-- [Hardware Setup](WIKI_HARDWARE.md) - Physical setup
-
-### Integrations
-- [Sports](WIKI_SPORTS.md) - All sports leagues
-- [Music](WIKI_MUSIC.md) - Spotify & YouTube Music
-- [Weather](WIKI_WEATHER.md) - Weather display
-- [Financial](WIKI_FINANCIAL.md) - Stocks & crypto
-- [Calendar](WIKI_CALENDAR.md) - Google Calendar
+- [Installation Guide](INSTALLATION_GUIDE.md) - Hardware setup and installation
 
 ### Technical
 - [Architecture](WIKI_ARCHITECTURE.md) - System design
-- [API Reference](WIKI_API_REFERENCE.md) - Technical docs
-- [Development](WIKI_DEVELOPMENT.md) - Extending the system
+- [Cache Strategy](CACHE_STRATEGY.md) - Caching implementation
+- [Cache Management](cache_management.md) - Cache utilities
 
 ---
 
