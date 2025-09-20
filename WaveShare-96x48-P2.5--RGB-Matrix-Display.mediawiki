@@ -23,6 +23,6 @@ IMPORTANT: You MUST solder the E-pad on the BOTTOM of the Bonnet to "8".
             "show_refresh_rate": false,
             "limit_refresh_rate_hz": 120
         },
-
+}
 
 <img width="175" height="151" alt="Screenshot 2025-09-19 174240" src="https://github.com/user-attachments/assets/14a520e2-80af-4288-85d0-9b8aba0b22b8" />
